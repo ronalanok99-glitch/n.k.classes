@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Coaching Classes in Diva, Thane | Pre-Primary, 1st-9th, SSC, 11th & 12th Science & Commerce -
+        N.K.Classes</title>
+    <meta name="description"
+        content="Best coaching center in Diva, Thane for 1st-12th SSC, Science & Commerce. Experienced teachers, small batches, excellent results.">
+    <meta name="keywords"
+        content="coaching diva, thane coaching, ssc classes,11th 12th coaching, science commerce classes,classes in diva, cbse board classes, s.s.c, icse board classes">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Maps API -->
+    <script async defer src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-blue: #2563eb;
+            --secondary-blue: #3b82f6;
+            --light-blue: #dbeafe;
+            --white: #ffffff;
+            --dark-gray: #1f2937;
+            --gray: #6b7280;
+            --light-gray: #f8fafc;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        .navbar {
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            gap: 10px;
+        }
+
+        .logo-img {
+            width: 50px;
+            height: 50px;
+            object-fit: contain;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-blue);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--dark-gray);
+            margin: 3px 0;
+            transition: 0.3s;
+        }
+
+        .notification {
+            background: #fffae6;
+            /* light yellow */
+            color: #856404;
+            /* dark yellow/brown */
+            text-align: center;
+            padding: 10px 20px;
+            font-weight: 500;
+            font-size: 1rem;
+            border-bottom: 1px solid #ffeeba;
+        }
+
+        .notification a {
+            color: var(--primary-blue);
+            text-decoration: underline;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+            color: white;
+            padding: 120px 20px 80px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero .tagline {
+            font-size: clamp(1.1rem, 3vw, 1.5rem);
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .btn-primary {
+            background: var(--white);
+            color: var(--primary-blue);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 255, 255, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-secondary:hover {
+            background: white;
+            color: var(--primary-blue);
+        }
+
+        /* Sections */
+        .section {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: clamp(2rem, 4vw, 3rem);
+            margin-bottom: 3rem;
+            color: var(--dark-gray);
+        }
+
+        /* Features */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 20px;
+            background: var(--white);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+
+        /* Courses */
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .course-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .course-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: var(--primary-blue);
+        }
+
+        /* Results */
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .result-card {
+            background: linear-gradient(135deg, var(--light-blue), var(--white));
+            padding: 2rem;
+            border-radius: 15px;
+            text-align: center;
+        }
+
+        .marks {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin: 1rem 0;
+        }
+
+        .topper-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin: 0 auto 1rem;
+            display: block;
+            border: 3px solid var(--primary-blue);
+        }
+
+        /* Gallery Section */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1rem;
+            margin-top: 3rem;
+        }
+
+        .gallery-item {
+            height: 250px;
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+            background: var(--light-gray);
+            /* fallback color */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Mobile responsiveness */
+        @media (max-width: 768px) {
+            .gallery-item {
+                height: 200px;
+            }
+        }
+
+        /* Reviews Section */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .review-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+
+        .review-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .review-header {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .review-logo {
+            width: 30px;
+            height: 30px;
+        }
+
+        .review-stars {
+            color: #FFD700;
+            /* Gold color for stars */
+            font-size: 1.2rem;
+        }
+
+        .review-text {
+            font-size: 1rem;
+            color: var(--dark-gray);
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .review-name {
+            font-weight: 600;
+            color: var(--primary-blue);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Contact Form */
+        .contact-form {
+            max-width: 600px;
+            margin: 3rem auto 0;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e5e7eb;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+        }
+
+        /* Branch Grid */
+        .branches-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        /* Branch Card */
+        .branch-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Hover Effect */
+        .branch-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Subtle Glow Effect */
+        .branch-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(90deg, transparent, var(--primary-blue), transparent);
+            transition: 0.5s;
+        }
+
+        .branch-card:hover::before {
+            left: 100%;
+        }
+
+        /* Title */
+        .branch-card h3 {
+            color: var(--primary-blue);
+            margin-bottom: 1rem;
+        }
+
+        /* Photos */
+        .branch-photos {
+            display: flex;
+            gap: 10px;
+            margin: 1rem 0;
+        }
+
+        .branch-photos img {
+            width: 50%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .branch-photos img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Address */
+        .branch-address {
+            margin: 1rem 0;
+            font-size: 0.95rem;
+        }
+
+        /* Map */
+        .branch-card iframe {
+            width: 100%;
+            height: 200px;
+            border-radius: 10px;
+            border: none;
+            margin: 1rem 0;
+        }
+
+        /* Buttons */
+        .branch-buttons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .branch-buttons a {
+            flex: 1;
+            text-align: center;
+        }
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .branch-photos {
+                flex-direction: column;
+            }
+
+            .branch-photos img {
+                width: 100%;
+            }
+
+            .branch-buttons {
+                flex-direction: column;
+            }
+        }
+
+        /* WhatsApp Button */
+        .branch-buttons .btn-secondary {
+            background: #04a3f3;
+            color: white;
+        }
+
+        .btn-whatsapp:hover {
+            background: #1ebe5d;
+            transform: scale(1.05);
+        }
+
+        /* Contact Info */
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            padding: 1.5rem;
+            background: var(--white);
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+            color: var(--primary-blue);
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--light-blue);
+            border-radius: 50%;
+        }
+
+        /* FAQ Section */
+        .faq-container {
+            max-width: 900px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .faq-item {
+            border: 1px solid #ddd;
+            padding: 15px 20px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            background-color: #fff;
+        }
+
+        .faq-item:hover {
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .faq-question {
+            font-weight: 600;
+            font-size: 1.1rem;
+        }
+
+        .faq-answer {
+            display: none;
+            margin-top: 10px;
+            font-weight: 400;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        /* Show answer when parent has active class */
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* Footer */
+        .footer {
+            background: var(--dark-gray);
+            color: white;
+            text-align: center;
+            padding: 3rem 20px 2rem;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+
+        .social-links a {
+            color: white;
+            font-size: 1.5rem;
+            transition: color 0.3s ease;
+        }
+
+        .social-links a:hover {
+            color: var(--primary-blue);
+        }
+
+        /* WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 3px #999;
+            z-index: 100;
+            animation: whatsapp-bounce 2s infinite;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        @keyframes whatsapp-bounce {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateY(0);
+            }
+
+            40% {
+                transform: translateY(-10px);
+            }
+
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hamburger {
+                display: flex;
+            }
+
+            .nav-menu {
+                position: fixed;
+                left: -100%;
+                top: 70px;
+                flex-direction: column;
+                background-color: white;
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                padding: 2rem 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+        }
+
+        /* Scroll behavior */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="images/logo.jpeg" alt="NK Classes Logo" class="logo-img">
+                N.K.Classes
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#courses" class="nav-link">Courses</a></li>
+                <li><a href="#results" class="nav-link">Results</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#our-branches" class="nav-link">Our Branches</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <section class="notification">
+            <p>📢 Admission open for 2026-27 batch! Limited seats available. <a href="#contact">Enroll Now</a>
+                <span class="close-notif">&times;</span>
+            </p>
+        </section>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>N.K.CLASSES</h1>
+            <p class="tagline"><i>LEARNING TODAY... LEADING TOMORROW</i></p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fas fa-user-plus"></i> Enroll Now
+                </a>
+                <a href="tel:+919619102923" class="btn btn-secondary">
+                    <i class="fas fa-phone"></i> Call Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                </div>
+                <h3>Experienced Teachers</h3>
+                <p>Team of Experienced Teachers with proven track record</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Small Batch Size</h3>
+                <p>Maximum 25 students per batch for personal attention</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-clipboard-check"></i>
+                </div>
+                <h3>Regular Test Series</h3>
+                <p>Weekly tests & monthly assessments with detailed analysis</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-tv"></i>
+                </div>
+                <h3>Smart & Digital Classroom</h3>
+                <p>Visual learning with smart boards and videos for better understanding</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <h3>AC Classrooms & CCTV Surveillance</h3>
+                <p>Comfortable AC classrooms with 24/7 CCTV for safe and focused learning</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-hand-holding-heart"></i>
+                </div>
+                <h3>Personal Attention</h3>
+                <p>Individual doubt clearing sessions for every student</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section" style="background: var(--light-gray);">
+        <h2 class="section-title">About Us</h2>
+        <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">
+                With <strong>15+ years of excellence</strong>, we have taught over <strong>5000+ students</strong>
+                in Diva, Thane. Our unique teaching methodology focuses on concept clarity,
+                regular practice, and exam-oriented preparation.
+            </p>
+            <p style="font-size: 1.1rem;">
+                Our expert faculty uses innovative teaching techniques combined with
+                personalized mentoring to ensure every student achieves their full potential.
+            </p>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section">
+        <h2 class="section-title">Our Courses</h2>
+        <div class="courses-grid">
+            <div class="course-card">
+                <h3 class="course-title">Pre-Primary (Nursery, Jr. KG, Sr. KG)</h3>
+
+                <ul style="margin: 1.5rem 0;">
+                    <li><i class="fas fa-check"
+                            style="color: var(--primary-blue); margin-right: 0.5rem;"></i>Activity-Based Learning</li>
+                    <li><i class="fas fa-check" style="color: var(--primary-blue); margin-right: 0.5rem;"></i>Personal
+                        Attention & Care</li>
+                    <li><i class="fas fa-check" style="color: var(--primary-blue); margin-right: 0.5rem;"></i>Safe &
+                        Friendly Environment</li>
+                    <a href="#contact" class="btn btn-primary" style="width: 100%;">Join Now</a>
+            </div>
+            <div class="course-card">
+                <h3 class="course-title">School Section (1th - 9th & 10th SSC Board)</h3>
+                <ul style="margin: 1.5rem 0;">
+                    <li><i class="fas fa-check" style="color: var(--primary-blue); margin-right: 0.5rem;"></i>All
+                        Subjects</li>
+                    <li><i class="fas fa-check"
+                            style="color: var(--primary-blue); margin-right: 0.5rem;"></i>Comprehensive Notes
+                    </li>
+                    <li><i class="fas fa-check" style="color: var(--primary-blue); margin-right: 0.5rem;"></i>Weekly
+                        Tests</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary" style="width: 100%;">Join Now</a>
+            </div>
+            <div class="course-card">
+                <h3 class="course-title">Science Section (11th & 12th Science)</h3>
+                <ul style="margin: 1.5rem 0;">
+                    <li><i class="fas fa-check" style="color: var(--primary-blue); margin-right: 0.5rem;"></i>
+                        Physics, Chemistry, Maths / Biology or Maths & Biology
+                    </li>
+                    <li><i class="fas fa-check" style="color: var(--primary-blue); margin-right: 0.5rem;"></i>Doubt
+                        Clearing Sessions</li>
+                    <li><i class="fas fa-check" style="color: var(--primary-blue); margin-right: 0.5rem;"></i>HSC Exam
+                        Focused</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary" style="width: 100%;">Join Now</a>
+            </div>
+            <div class="course-card">
+                <h3 class="course-title">Commerce section (11th & 12th Commerce)</h3>
+                <ul style="margin: 1.5rem 0;">
+                    <li><i class="fas fa-check" style="color: var(--primary-blue); margin-right: 0.5rem;"></i>Book
+                        Keeping,
+                        Economics, Maths, Secretarial Practice(SP), Organization of Commerce and Management(OCM)
+                    </li>
+                    <li><i class="fas fa-check"
+                            style="color: var(--primary-blue); margin-right: 0.5rem;"></i>Handwritten Notes</li>
+                    <li><i class="fas fa-check" style="color: var(--primary-blue); margin-right: 0.5rem;"></i>Previous
+                        Year Papers</li>
+                </ul>
+                <a href="#contact" class="btn btn-primary" style="width: 100%;">Join Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <section id="results" class="section" style="background: var(--light-gray);">
+        <h2 class="section-title">Our Results</h2>
+        <div class="result-card">
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section">
+        <h2 class="section-title">Gallery</h2>
+        <div class="gallery-grid">
+            <div class="gallery-item"><img src="images/N.k. Classes New Year Event.jpeg" alt="Gallery Image 1"></div>
+            <div class="gallery-item"><img src="images/Certificate3.jpeg" alt="Gallery Image 2"></div>
+            <div class="gallery-item"><img src="images/Picnic2.jpeg" alt="Gallery Image 3"></div>
+            <div class="gallery-item"><img src="images/Picnic.jpeg" alt="Gallery Image 4"></div>
+            <div class="gallery-item"><img src="images/Activity2.jpeg" alt="Gallery Image 5"></div>
+            <div class="gallery-item"><img src="images/Sports day2.jpeg" alt="Gallery Image 6"></div>
+            <div class="gallery-item"><img src="images/Parents Meet.jpeg" alt="Gallery Image 7"></div>
+            <div class="gallery-item"><img src="images/" alt="Gallery Image 8"></div>
+            <div class="gallery-item"><img src="images/" alt="Gallery Image 9"></div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section">
+        <h2 class="section-title">Student & Parent Reviews</h2>
+        <div class="reviews-grid">
+            <!-- Review 1 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="images/google.png" alt="Google Logo" class="review-logo">
+                    <div class="review-stars">★★★★★</div>
+                </div>
+                <p class="review-text">
+                    "N.K. Classes helped me achieve excellent marks in my exams. Highly recommend their guidance!"
+                </p>
+                <p class="review-name">– Riya Sharma</p>
+            </div>
+            <!-- Review 2 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="images/google.png" alt="Google Logo" class="review-logo">
+                    <div class="review-stars">★★★★★</div>
+                </div>
+                <p class="review-text">
+                    "Very supportive teachers and well-organized classes. My confidence improved a lot."
+                </p>
+                <p class="review-name">– Amit Deshmukh</p>
+            </div>
+            <!-- Review 3 -->
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="images/google.png" alt="Google Logo" class="review-logo">
+                    <div class="review-stars">★★★★★</div>
+                </div>
+                <p class="review-text">
+                    "Small batches and clear explanations made learning easier. I scored top marks!"
+                </p>
+                <p class="review-name">– Sneha Patil</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" style="background: var(--light-gray);">
+        <h2 class="section-title">Get In Touch</h2>
+
+        <!-- Contact Form -->
+        <form class="contact-form" onsubmit="submitFormWhatsapp(event)">
+            <div class="form-group">
+                <label><i class="fas fa-user"></i> Full Name</label>
+                <input type="text" name="name" required>
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-phone"></i> Phone Number</label>
+                <input type="tel" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-graduation-cap"></i> Class/Standard</label>
+                <select name="class" required>
+                    <option value="">Select Class</option>
+                    <option value="Pre-Primary">Pre-Primary</option>
+                    <option value="1st - 9th">1st - 9th</option>
+                    <option value="10th">10th SSC</option>
+                    <option value="11th-science">11th Science</option>
+                    <option value="11th-commerce">11th Commerce</option>
+                    <option value="12th-science">12th Science</option>
+                    <option value="12th-commerce">12th Commerce</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label><i class="fas fa-message"></i> Message</label>
+                <textarea rows="5" name="message" placeholder="Tell us about your requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.2rem;">
+                <i class="fas fa-paper-plane"></i> Send Inquiry
+            </button>
+        </form>
+
+        <!--Branches-->
+        <section id="our-branches" class="section">
+            <h2 class="section-title">Our Branches</h2>
+
+            <div class="branches-grid">
+
+                <!-- Branch 1 -->
+                <div class="branch-card">
+                    <h3>Main Branch – Sadguru Nagar Branch</h3>
+
+                    <p>
+                        Best coaching classes near Diva Station East for Pre-Primary, School Section, SSC, 11th & 12th
+                        with
+                        experienced teachers and small
+                        batches.
+                    </p>
+
+                    <div class="branch-photos">
+                        <img src="images/diva-east-station-1.jpg" alt="">
+                        <img src="images/diva-east-station-2.jpg" alt="">
+                    </div>
+
+                    <p class="branch-address">
+                        <strong>Address:</strong> Gala No. 13, Room No. 1 & 3, Gr Floor, A-Wing, Nivedan Apartment,
+                        Sadguru Nagar, Phase 2, Diva(East),400612.
+                    </p>
+
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3768.2092149104055!2d73.04533177375993!3d19.186062348510948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7bf629ee13619%3A0xda543d03c602e066!2sN.K.CLASSES!5e0!3m2!1sen!2sin!4v1774523285234!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    <div class="branch-buttons">
+                        <a href="tel:+919619102923" class="btn btn-primary">Call Now</a>
+                        <a href="https://wa.me/917021239487" target="_blank" class="btn btn-secondary">WhatsApp</a>
+                    </div>
+                </div>
+
+                <!-- Branch 2 -->
+                <div class="branch-card">
+                    <h3>Branch 2 – Dativali Road Branch</h3>
+
+                    <p>
+                        Top coaching classes in Dativali Road Diva East for Pre-Primary, School Section, SSC, 11th &
+                        12th
+                        with personal attention and excellent academic
+                        results.
+                    </p>
+
+                    <div class="branch-photos">
+                        <img src="images/diva-east-shilroad-1.jpg" alt="">
+                        <img src="images/diva-east-shilroad-2.jpg" alt="">
+                    </div>
+
+                    <p class="branch-address">
+                        <strong>Address:</strong> Shree Sainath Height, Gala No - 1, 2 And Room No -2
+                        , 1st Floor, Sainath nagar, Diva Dativali Road, Diva(East),400612.
+                    </p>
+
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d942.0412995232829!2d73.05177326948733!3d19.187985665478028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7bf003152b6db%3A0x16d15a6be02727c9!2sSainath%20Apt%20dativali%20rode%20diva%20east!5e0!3m2!1sen!2sin!4v1774523671136!5m2!1sen!2sin"
+                        width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+                    <div class="branch-buttons">
+                        <a href="tel:+917021239212" class="btn btn-primary">Call Now</a>
+                        <a href="https://wa.me/917021239212" target="_blank" class="btn btn-secondary">WhatsApp</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Information -->
+        <div class="contact-info">
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <div>
+                    <h4><strong>Visit us :</strong></h4>
+
+                    <p>
+                        <strong>Main Branch:</strong> Sadguru Nagar, Diva East, Thane<br>
+                        <strong>Branch 2:</strong> Dativali Road, Diva East, Thane
+                    </p>
+
+                    <p style="margin-top: 0.5rem;">
+                        👉 <a href="#our-branches" style="color: var(--primary-blue); font-weight: 500;">
+                            View Full Details & Directions
+                        </a>
+                    </p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fas fa-phone"></i>
+                </div>
+                <div>
+                    <h4>Call Us :</h4>
+                    <p><a href="tel:+919619102923" style="color: inherit;">+91 96191 02923</a><br>
+                        <a href="tel:+917021239212" style="color: inherit;">+91 70212 39212</a><br>
+                        <a href="tel:+917021239487" style="color: inherit;">+91 70212 39487</a><br>
+                    </p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <div>
+                    <h4>Email :</h4>
+                    <p><a href="mailto:nkclasses2018@gmail.com" style="color: inherit;">nkclasses2018@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other sections like contact -->
+    <section id="faq" class="section">
+        <h2 class="section-title">Frequently Asked Questions (FAQ)</h2>
+
+        <div class="faq-container">
+
+            <div class="faq-item">
+                <div class="faq-question">What is the batch size for your classes?</div>
+                <div class="faq-answer">Our batches are limited to 25 students to ensure individual attention for every
+                    student.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Do you provide study materials?</div>
+                <div class="faq-answer">Yes, we provide comprehensive notes and reference material for all subjects.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">What are the timings for the classes?</div>
+                <div class="faq-answer">We have flexible batches in the morning, afternoon, and evening. Timings depend
+                    on class and level.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">What is the fee structure?</div>
+                <div class="faq-answer">Fees vary depending on the course and batch. Contact us directly for detailed
+                    fee information.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">How can I enroll my child?</div>
+                <div class="faq-answer">You can fill the contact form above or directly call us at +91 9619102923 to
+                    enroll.</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        …
+    </footer>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div style="max-width: 1200px; margin: 0 auto;">
+            <h3>N.K.Classes</h3>
+            <p><i>LEARNING TODAY... LEADING TOMORROW</i> | Diva, Thane</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+            <p style="margin-top: 2rem; opacity: 0.8;">© 2026 N.K.Classes, Diva. All rights reserved.<br>
+                Developed & Designed by SR Works<br>
+                <a href="https://wa.me/917900108438" target="_blank">Contact for Website</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/917021239212?text=Hi!%20I%20want%20to%20know%20more%20about%20your%20coaching%20classes."
+        class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile Navigation Toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+        document.querySelector('.close-notif').addEventListener('click', function () {
+            // Hide the closest notification section
+            this.closest('.notification').style.display = 'none';
+        });
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Navbar background on scroll
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.style.background = 'rgba(255, 255, 255, 0.95)';
+                navbar.style.backdropFilter = 'blur(10px)';
+            } else {
+                navbar.style.background = 'var(--white)';
+                navbar.style.backdropFilter = 'none';
+            }
+        });
+
+        // Animate elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.feature-card, .course-card, .result-card, .gallery-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+        function submitFormWhatsapp(event) {
+            event.preventDefault(); // prevent normal form submission
+
+            const formData = new FormData(event.target);
+            const name = formData.get('name');
+            const phone = formData.get('phone');
+            const studentClass = formData.get('class');
+            const message = formData.get('message');
+
+            // Construct WhatsApp message
+            let text = `Hi! I am ${name}.\n`;
+            text += `Phone: ${phone}\n`;
+            text += `Class: ${studentClass}\n`;
+            if (message) text += `Message: ${message}\n`;
+            text += `I want to know more about your classes.\n`; // Added line
+
+            // WhatsApp number (your coaching number)
+            const whatsappNumber = '917021239212'; // change to your number
+
+            // Open WhatsApp chat
+            const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+            window.open(whatsappURL, '_blank');
+
+            // Simulate form submission
+            alert('Thank you for your inquiry! We will contact you within 24 hours.');
+            event.target.reset();
+        }
+
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.addEventListener('click', () => {
+                item.classList.toggle('active');
+            });
+        });
+
+    </script>
+</body>
+
+</html>
